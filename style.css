@@ -1,0 +1,59 @@
+body {
+    font-family: Arial;
+    background: white;
+    margin: 20px;
+}
+
+h1 {
+    color: black;
+    text-align: center;
+}
+
+h2 {
+    color: gray;
+    margin-top: 20px;
+}
+
+input, button {
+    padding: 5px;
+    margin: 5px;
+}
+
+button {
+    background: lightgray;
+    border: 1px solid gray;
+    padding: 8px;
+    cursor: pointer;
+}
+
+table {
+    background: white;
+    border-collapse: collapse;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+th {
+    background: lightgray;
+    padding: 8px;
+}
+
+td {
+    border: 1px solid gray;
+    padding: 8px;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 5px;
+    }
+}

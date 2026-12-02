@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistema de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<h1>Sistema de Tareas</h1>
+
+<h2>Crear tarea</h2>
+
+<label for="titulo">Título:</label>
+<input id="titulo">
+
+<label for="descripcion">Descripción:</label>
+<input id="descripcion">
+
+<label for="Persona a cargo">Persona a cargo:</label>
+<input id="persona">
+
+<button onclick="guardarTarea()">Guardar</button>
+
+<h2>Lista de tareas</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Título</th>
+            <th>Descripción</th>
+            <th>Estado</th>
+            <th>Persona a cargo</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody id="lista"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
